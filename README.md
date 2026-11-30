@@ -191,6 +191,17 @@ A threading event prevents nodes from sending messages before all required conne
 
 After every node finishes processing its input file, the program shuts down the nodes, CAS switches, and central switches. The program then exits automatically.
 
+Sample input files are provided in samples/auto_3x2.
+
+To copy the sample files into the project directory and run
+the network:
+
+    cp samples/auto_3x2/*.txt .
+    make run NETWORKS=3 NODES=2
+
+The network automatically shuts down after all nodes finish
+processing their input files.
+
 Running Individual Components
 -----------------------------
 
@@ -502,7 +513,15 @@ Known Bugs and Limitations
 Git Repository Statistics
 -------------------------
 
-Repository: [ADD REPOSITORY LINK]
+Repository: https://github.com/kee-t/CSCI3053_Project3
+
+Branch: main
+
+Contributor: Theryn Kee
+
+The initial commit contains the implemented Star of Stars network, including the node and switch classes, firewall implementation, frame encoding and decoding, Shadow CCS, automatic network runner, unit tests, sample input files, Makefile, and project documentation.
+
+Git was used for version control and storing the project source code on GitHub.
 
 
 References
