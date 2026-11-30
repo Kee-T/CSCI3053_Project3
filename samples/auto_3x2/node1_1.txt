@@ -1,0 +1,3 @@
+1_2: Testing local communication
+3_2: Testing global communication
+2_2: Testing blocked global traffic
